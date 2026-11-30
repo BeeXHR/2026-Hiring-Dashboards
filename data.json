@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:32:34.829+08:00",
+  "updated": "2026-11-30T18:35:21.583+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -131,6 +131,24 @@
       "Position": "Quality Assurance Engineer",
       "Reached Out": 22,
       "Resume Screened": 67,
+      "Technical Assignment Sent": 3
+    },
+    {
+      "name": "Nov 2026 - Manufacturing Engineer",
+      "Month": "2026-11-01",
+      "Position": "Manufacturing Engineer"
+    },
+    {
+      "name": "Oct 2026 - Manufacturing Engineer",
+      "Applied": 31,
+      "Close Rate (%)": 0,
+      "HR Interview Done": 4,
+      "Interview Show Rate (%)": 50,
+      "Month": "2026-10-01",
+      "Offer Rate (%)": 0,
+      "Position": "Manufacturing Engineer",
+      "Reached Out": 8,
+      "Resume Screened": 31,
       "Technical Assignment Sent": 3
     },
     {
@@ -2192,24 +2210,6 @@
       "Resume Screened": 88,
       "Technical Assignment Sent": 2,
       "Technical Interview Scheduled": 1
-    },
-    {
-      "name": "Nov 2026 - Manufacturing Engineer",
-      "Month": "2026-11-01",
-      "Position": "Manufacturing Engineer Intern"
-    },
-    {
-      "name": "Oct 2026 - Manufacturing Engineer",
-      "Applied": 31,
-      "Close Rate (%)": 0,
-      "HR Interview Done": 4,
-      "Interview Show Rate (%)": 50,
-      "Month": "2026-10-01",
-      "Offer Rate (%)": 0,
-      "Position": "Manufacturing Engineer Intern",
-      "Reached Out": 8,
-      "Resume Screened": 31,
-      "Technical Assignment Sent": 3
     },
     {
       "name": "Aug 2026 - Manufacturing Eng Intern",
