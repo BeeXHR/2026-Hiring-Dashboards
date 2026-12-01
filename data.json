@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:26:05.920+08:00",
+  "updated": "2026-12-01T18:30:22.194+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -56,6 +56,11 @@
   ],
   "rows": [
     {
+      "name": "Dec 2026 - Prod Manager",
+      "Month": "2026-12-01",
+      "Position": "Production Manager"
+    },
+    {
       "name": "Nov 2026 - Prod Manager",
       "Applied": 12,
       "Close Rate (%)": 0,
@@ -82,6 +87,11 @@
       "Resume Screened": 26
     },
     {
+      "name": "Dec 2026 - Sr RASE",
+      "Month": "2026-12-01",
+      "Position": "Sr RASE"
+    },
+    {
       "name": "Nov 2026 - Sr RASE",
       "Applied": 9,
       "Close Rate (%)": 0,
@@ -106,6 +116,11 @@
       "Reached Out": 4,
       "Resume Screened": 11,
       "Technical Assignment Sent": 2
+    },
+    {
+      "name": "Dec 2026 - Test Engineer",
+      "Month": "2026-12-01",
+      "Position": "Test Engineer"
     },
     {
       "name": "Nov 2026 - Test Engineer",
@@ -136,6 +151,11 @@
       "Technical Assignment Sent": 4
     },
     {
+      "name": "Dec 2026 - QA Engineer",
+      "Month": "2026-12-01",
+      "Position": "Quality Assurance Engineer"
+    },
+    {
       "name": "Nov 2026 - QA Engineer",
       "Applied": 24,
       "Close Rate (%)": 0,
@@ -160,6 +180,11 @@
       "Reached Out": 22,
       "Resume Screened": 67,
       "Technical Assignment Sent": 3
+    },
+    {
+      "name": "Dec 2026 - Manufacturing Engineer",
+      "Month": "2026-12-01",
+      "Position": "Manufacturing Engineer"
     },
     {
       "name": "Nov 2026 - Manufacturing Engineer",
@@ -198,6 +223,11 @@
       "Position": "Manufacturing Engineer",
       "Reached Out": 1,
       "Resume Screened": 2
+    },
+    {
+      "name": "Dec 2026 - RASE",
+      "Month": "2026-12-01",
+      "Position": "Robotics Autonomy Software Engineer"
     },
     {
       "name": "Nov 2026 - RASE",
@@ -317,6 +347,11 @@
       "Technical Interview Scheduled": 0
     },
     {
+      "name": "Dec 2026 - Robotics Technical Writer",
+      "Month": "2026-12-01",
+      "Position": "Robotics Technical Writer"
+    },
+    {
       "name": "Nov 2026 - Robotics Technical Writer",
       "Applied": 5,
       "Close Rate (%)": 0,
@@ -366,6 +401,11 @@
       "Resume Screened": 30
     },
     {
+      "name": "Dec 2026 - BD Manager (Intl Defense)",
+      "Month": "2026-12-01",
+      "Position": "BD Manager (Intl Defense)"
+    },
+    {
       "name": "Nov 2026 - BD Manager (Intl Defense)",
       "Applied": 17,
       "Close Rate (%)": 100,
@@ -398,6 +438,11 @@
       "Technical Interview Scheduled": 1
     },
     {
+      "name": "Dec 2026 - Test Technician",
+      "Month": "2026-12-01",
+      "Position": "Test Technician"
+    },
+    {
       "name": "Nov 2026 - Test Technician",
       "Applied": 11,
       "Month": "2026-11-01",
@@ -417,6 +462,11 @@
       "Resume Screened": 6
     },
     {
+      "name": "Dec 2026 - QC Technician",
+      "Month": "2026-12-01",
+      "Position": "QC Technician"
+    },
+    {
       "name": "Nov 2026 - QC Technician",
       "Applied": 22,
       "Month": "2026-11-01",
@@ -434,6 +484,11 @@
       "Position": "QC Technician",
       "Reached Out": 1,
       "Resume Screened": 6
+    },
+    {
+      "name": "Dec 2026 - Draftsman",
+      "Month": "2026-12-01",
+      "Position": "Assistant Electrical Engineer"
     },
     {
       "name": "Nov 2026 - Draftsman",
@@ -512,6 +567,11 @@
       "Technical Interview Scheduled": 1
     },
     {
+      "name": "Dec 2026 - Production Planner",
+      "Month": "2026-12-01",
+      "Position": "Production Planner"
+    },
+    {
       "name": "Nov 2026 - Production Planner",
       "Applied": 8,
       "Month": "2026-11-01",
@@ -529,6 +589,11 @@
       "Position": "Production Planner",
       "Reached Out": 6,
       "Resume Screened": 8
+    },
+    {
+      "name": "Dec 2026 - Project Engineer (Defense)",
+      "Month": "2026-12-01",
+      "Position": "Project Engineer (Defense)"
     },
     {
       "name": "Nov 2026 - Project Engineer (Defense)",
@@ -635,6 +700,11 @@
       "Technical Interview Scheduled": 2
     },
     {
+      "name": "Dec 2026 - Buyer 2",
+      "Month": "2026-12-01",
+      "Position": "Buyer 2"
+    },
+    {
       "name": "Nov 2026 - Buyer 2",
       "Applied": 16,
       "Close Rate (%)": 0,
@@ -659,6 +729,11 @@
       "Resume Screened": 27
     },
     {
+      "name": "Dec 2026 - I&L Executive",
+      "Month": "2026-12-01",
+      "Position": "Inventory & Logistics Executive"
+    },
+    {
       "name": "Nov 2026 - I&L Executive",
       "Applied": 35,
       "Month": "2026-11-01",
@@ -676,6 +751,11 @@
       "Position": "Inventory & Logistics Executive",
       "Reached Out": 6,
       "Resume Screened": 10
+    },
+    {
+      "name": "Dec 2026 - Sales Engineer",
+      "Month": "2026-12-01",
+      "Position": "Sales Engineer"
     },
     {
       "name": "Nov 2026 - Sales Engineer",
@@ -792,6 +872,11 @@
       "Resume Screened": 20,
       "Technical Assignment Sent": 10,
       "Technical Interview Scheduled": 2
+    },
+    {
+      "name": "Dec 2026 - Sales Engineer (MY)",
+      "Month": "2026-12-01",
+      "Position": "Sales Engineer (MY)"
     },
     {
       "name": "Nov 2026 - Sales Engineer (MY)",
@@ -1096,6 +1181,11 @@
       "Technical Interview Scheduled": 1
     },
     {
+      "name": "Dec 2026 - Project Engineer (MY)",
+      "Month": "2026-12-01",
+      "Position": "Project Engineer (MY)"
+    },
+    {
       "name": "Nov 2026 - Project Engineer (MY)",
       "Month": "2026-11-01",
       "Position": "Project Engineer (MY)"
@@ -1174,6 +1264,11 @@
       "Technical Interview Scheduled": 0
     },
     {
+      "name": "Dec 2026 - Mktg Asso",
+      "Month": "2026-12-01",
+      "Position": "Marketing Associate"
+    },
+    {
       "name": "Nov 2026 - Mktg Asso",
       "Applied": 21,
       "Close Rate (%)": 0,
@@ -1210,6 +1305,11 @@
       "Reached Out": 2,
       "Resume Screened": 11,
       "Technical Interview Scheduled": 1
+    },
+    {
+      "name": "Dec 2026 - Ops Tech",
+      "Month": "2026-12-01",
+      "Position": "Operations Technician"
     },
     {
       "name": "Nov 2026 - Ops Tech",
@@ -1326,6 +1426,11 @@
       "Technical Interview Scheduled": 2
     },
     {
+      "name": "Dec 2026 - Sr HR Manager",
+      "Month": "2026-12-01",
+      "Position": "Senior HR Manager"
+    },
+    {
       "name": "Nov 2026 - Sr HR Manager",
       "Applied": 27,
       "Close Rate (%)": 100,
@@ -1396,6 +1501,11 @@
       "Technical Assignment Sent": 5,
       "Technical Interview Scheduled": 1,
       "Time to Hire": 17
+    },
+    {
+      "name": "Dec 2026 - Biz Ops Intern",
+      "Month": "2026-12-01",
+      "Position": "Business Operations Intern"
     },
     {
       "name": "Nov 2026 - Biz Ops Intern",
@@ -1517,6 +1627,11 @@
       "Technical Interview Scheduled": 1
     },
     {
+      "name": "Dec 2026 - Robotics Software Intern",
+      "Month": "2026-12-01",
+      "Position": "Software Intern"
+    },
+    {
       "name": "Nov 2026 - Robotics Software Intern",
       "Applied": 15,
       "Close Rate (%)": 0,
@@ -1634,6 +1749,11 @@
       "Resume Screened": 24,
       "Technical Assignment Sent": 7,
       "Technical Interview Scheduled": 1
+    },
+    {
+      "name": "Dec 2026 - ID Intern",
+      "Month": "2026-12-01",
+      "Position": "Industrial Design Intern"
     },
     {
       "name": "Nov 2026 - ID Intern",
@@ -1763,6 +1883,11 @@
       "Technical Interview Scheduled": 2
     },
     {
+      "name": "Dec 2026 - Mechatronics Intern",
+      "Month": "2026-12-01",
+      "Position": "Mechatronics Intern"
+    },
+    {
       "name": "Nov 2026 - Mechatronics Intern",
       "Applied": 18,
       "Interview Show Rate (%)": 0,
@@ -1831,6 +1956,11 @@
       "Time to Hire": 16
     },
     {
+      "name": "Dec 2026 - Fullstack Robotics Intern",
+      "Month": "2026-12-01",
+      "Position": "Fullstack Robotics Intern"
+    },
+    {
       "name": "Nov 2026 - Fullstack Robotics Intern",
       "Applied": 15,
       "Close Rate (%)": 0,
@@ -1895,6 +2025,11 @@
       "Resume Screened": 23
     },
     {
+      "name": "Dec 2026 - Finance Intern",
+      "Month": "2026-12-01",
+      "Position": "Finance Intern"
+    },
+    {
       "name": "Nov 2026 - Finance Intern",
       "Applied": 12,
       "Close Rate (%)": 0,
@@ -1935,6 +2070,11 @@
       "Technical Assignment Sent": 4,
       "Technical Interview Scheduled": 4,
       "Time to Hire": 13
+    },
+    {
+      "name": "Dec 2026 - Mechanical Intern",
+      "Month": "2026-12-01",
+      "Position": "Mechanical Intern"
     },
     {
       "name": "Nov 2026 - Mechanical Intern",
@@ -2137,6 +2277,11 @@
       "Technical Assignment Sent": 4,
       "Technical Interview Scheduled": 3,
       "Time to Hire": 14
+    },
+    {
+      "name": "Dec 2026 - HR Ops Intern",
+      "Month": "2026-12-01",
+      "Position": "HR Operations Intern"
     },
     {
       "name": "Nov 2026 - HR Ops Intern",
@@ -2487,6 +2632,11 @@
       "Resume Screened": 26,
       "Technical Assignment Sent": 1,
       "Technical Interview Scheduled": 0
+    },
+    {
+      "name": "Dec 2026 - Prod Tech",
+      "Month": "2026-12-01",
+      "Position": "Production Technician"
     },
     {
       "name": "Nov 2026 - Prod Tech",
