@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:54:14.533+08:00",
+  "updated": "2026-12-10T15:54:03.345+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -1887,7 +1887,6 @@
     },
     {
       "name": "Dec 2026 - Mechatronics Intern",
-      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Mechatronics Intern"
     },
@@ -1961,7 +1960,6 @@
     },
     {
       "name": "Dec 2026 - Fullstack Robotics Intern",
-      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Fullstack Robotics Intern"
     },
@@ -2031,7 +2029,6 @@
     },
     {
       "name": "Dec 2026 - Finance Intern",
-      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Finance Intern"
     },
@@ -2079,7 +2076,6 @@
     },
     {
       "name": "Dec 2026 - Mechanical Intern",
-      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Mechanical Intern"
     },
@@ -2287,7 +2283,6 @@
     },
     {
       "name": "Dec 2026 - HR Ops Intern",
-      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "HR Operations Intern"
     },
@@ -2643,7 +2638,6 @@
     },
     {
       "name": "Dec 2026 - Prod Tech",
-      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Production Technician"
     },
