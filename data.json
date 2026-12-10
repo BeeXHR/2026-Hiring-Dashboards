@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:29.054+08:00",
+  "updated": "2026-12-10T15:53:19.673+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -231,7 +231,6 @@
     },
     {
       "name": "Dec 2026 - RASE",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Robotics Autonomy Software Engineer"
     },
@@ -408,7 +407,6 @@
     },
     {
       "name": "Dec 2026 - BD Manager (Intl Defense)",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "BD Manager (Intl Defense)"
     },
@@ -446,7 +444,6 @@
     },
     {
       "name": "Dec 2026 - Test Technician",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Test Technician"
     },
