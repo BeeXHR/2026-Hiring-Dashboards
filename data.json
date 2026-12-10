@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:54:50.197+08:00",
+  "updated": "2026-12-10T15:54:54.435+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2638,7 +2638,7 @@
     },
     {
       "name": "Dec 2026 - Ops Manager",
-      "Month": "2026-12-01",
+      "Month": "2026-12-10",
       "Position": "Operations Manager"
     },
     {
