@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:15.966+08:00",
+  "updated": "2026-12-10T15:53:18.002+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -155,6 +155,7 @@
     },
     {
       "name": "Dec 2026 - QA Engineer",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Quality Assurance Engineer"
     },
