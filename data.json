@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:36.614+08:00",
+  "updated": "2026-12-10T15:53:51.913+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -742,11 +742,6 @@
       "Resume Screened": 27
     },
     {
-      "name": "Dec 2026 - I&L Executive",
-      "Month": "2026-12-01",
-      "Position": "Inventory & Logistics Executive"
-    },
-    {
       "name": "Nov 2026 - I&L Executive",
       "Applied": 35,
       "Month": "2026-11-01",
@@ -869,6 +864,22 @@
       "Resume Screened": 26,
       "Technical Assignment Sent": 5,
       "Technical Interview Scheduled": 0
+    },
+    {
+      "name": "April 2026 - Sales Engineer",
+      "Applied": 20,
+      "Close Rate (%)": 0,
+      "Culture Fit Interview": 1,
+      "HR Interview Done": 12,
+      "Interview Show Rate (%)": 150,
+      "Month": "2026-04-01",
+      "Offer Rate (%)": 0,
+      "Offered": 0,
+      "Position": "Sales Engineer",
+      "Reached Out": 8,
+      "Resume Screened": 20,
+      "Technical Assignment Sent": 10,
+      "Technical Interview Scheduled": 2
     },
     {
       "name": "Dec 2026 - Sales Engineer (MY)",
@@ -1179,6 +1190,7 @@
     },
     {
       "name": "Dec 2026 - Project Engineer (MY)",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Project Engineer (MY)"
     },
@@ -1259,11 +1271,6 @@
       "Resume Screened": 21,
       "Technical Assignment Sent": 0,
       "Technical Interview Scheduled": 0
-    },
-    {
-      "name": "Dec 2026 - Mktg Asso",
-      "Month": "2026-12-01",
-      "Position": "Marketing Associate"
     },
     {
       "name": "Nov 2026 - Mktg Asso",
