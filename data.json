@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:54:00.783+08:00",
+  "updated": "2026-12-10T15:54:02.535+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -1629,6 +1629,7 @@
     },
     {
       "name": "Dec 2026 - Robotics Software Intern",
+      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Software Intern"
     },
@@ -1753,6 +1754,7 @@
     },
     {
       "name": "Dec 2026 - ID Intern",
+      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Industrial Design Intern"
     },
