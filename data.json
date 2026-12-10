@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:58:16.992+08:00",
+  "updated": "2026-12-10T15:58:22.884+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -757,6 +757,7 @@
     },
     {
       "name": "Dec 2026 - Sales Engineer",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Sales Engineer"
     },
@@ -878,6 +879,7 @@
     },
     {
       "name": "Dec 2026 - Sales Engineer (MY)",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Sales Engineer (MY)"
     },
