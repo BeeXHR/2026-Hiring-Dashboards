@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:01:59.906+08:00",
+  "updated": "2026-12-10T16:03:51.950+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2878,6 +2878,9 @@
       "Resume Screened": 2,
       "Technical Assignment Sent": 0,
       "Technical Interview Scheduled": 0
+    },
+    {
+      "name": "Dec 2026 - Manufacturing Intern"
     }
   ]
 }
