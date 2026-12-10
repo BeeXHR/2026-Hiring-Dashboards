@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:01:45.857+08:00",
+  "updated": "2026-12-10T16:01:53.041+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2645,6 +2645,10 @@
       "Position": "Operations Manager"
     },
     {
+      "name": "Dec 2026 - Prod Supervisor",
+      "Position": "Production Supervisor"
+    },
+    {
       "name": "Dec 2026 - Prod Tech",
       "Employment Type": "Intern",
       "Month": "2026-12-01",
@@ -2872,9 +2876,6 @@
       "Resume Screened": 2,
       "Technical Assignment Sent": 0,
       "Technical Interview Scheduled": 0
-    },
-    {
-      "name": "Dec 2026 - Prod Supervisor"
     }
   ]
 }
