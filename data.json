@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:07:08.273+08:00",
+  "updated": "2026-12-10T16:07:34.539+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -488,12 +488,6 @@
       "Position": "QC Technician",
       "Reached Out": 1,
       "Resume Screened": 6
-    },
-    {
-      "name": "Dec 2026 - Draftsman",
-      "Employment Type": "Full-time",
-      "Month": "2026-12-01",
-      "Position": "Assistant Electrical Engineer"
     },
     {
       "name": "Nov 2026 - Draftsman",
@@ -2314,6 +2308,12 @@
       "Position": "HR Operations Intern",
       "Reached Out": 2,
       "Resume Screened": 4
+    },
+    {
+      "name": "Dec 2026 - Draftsman",
+      "Employment Type": "Full-time",
+      "Month": "2026-12-01",
+      "Position": "Draftsman"
     },
     {
       "name": "Oct 2026 - Electrical Intern",
