@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:03:56.538+08:00",
+  "updated": "2026-12-10T16:04:00.270+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2505,6 +2505,7 @@
     },
     {
       "name": "Dec 2026 - Manufacturing Intern",
+      "Employment Type": "Intern",
       "Position": "Manufacturing Engineer Intern"
     },
     {
