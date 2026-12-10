@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:43.281+08:00",
+  "updated": "2026-12-10T15:53:48.130+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -1190,6 +1190,7 @@
     },
     {
       "name": "Dec 2026 - Project Engineer (MY)",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Project Engineer (MY)"
     },
