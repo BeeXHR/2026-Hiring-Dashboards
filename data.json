@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:22.242+08:00",
+  "updated": "2026-12-10T15:53:25.385+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -408,6 +408,7 @@
     },
     {
       "name": "Dec 2026 - BD Manager (Intl Defense)",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "BD Manager (Intl Defense)"
     },
@@ -445,6 +446,7 @@
     },
     {
       "name": "Dec 2026 - Test Technician",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Test Technician"
     },
