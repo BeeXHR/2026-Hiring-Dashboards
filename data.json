@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:22:12.794+08:00",
+  "updated": "2026-12-10T16:22:14.888+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2312,6 +2312,7 @@
     {
       "name": "Dec 2026 - App Software Engineer",
       "Employment Type": "Full-time",
+      "Month": "2026-12-01",
       "Position": "Application Software Engineer"
     },
     {
