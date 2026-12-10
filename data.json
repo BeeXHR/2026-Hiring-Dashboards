@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:30.329+08:00",
+  "updated": "2026-12-10T15:53:26.489+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -471,7 +471,6 @@
     },
     {
       "name": "Dec 2026 - QC Technician",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "QC Technician"
     },
@@ -496,7 +495,6 @@
     },
     {
       "name": "Dec 2026 - Draftsman",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Assistant Electrical Engineer"
     },
