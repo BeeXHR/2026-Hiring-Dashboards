@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:03:51.950+08:00",
+  "updated": "2026-12-10T16:03:56.538+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2504,6 +2504,10 @@
       "Technical Interview Scheduled": 1
     },
     {
+      "name": "Dec 2026 - Manufacturing Intern",
+      "Position": "Manufacturing Engineer Intern"
+    },
+    {
       "name": "Aug 2026 - Manufacturing Eng Intern",
       "Applied": 7,
       "Close Rate (%)": 0,
@@ -2878,9 +2882,6 @@
       "Resume Screened": 2,
       "Technical Assignment Sent": 0,
       "Technical Interview Scheduled": 0
-    },
-    {
-      "name": "Dec 2026 - Manufacturing Intern"
     }
   ]
 }
