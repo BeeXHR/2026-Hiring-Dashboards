@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:07:34.539+08:00",
+  "updated": "2026-12-10T16:09:08.735+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2653,7 +2653,6 @@
     {
       "name": "Dec 2026 - Prod Supervisor",
       "Employment Type": "Full-time",
-      "Month": "2026-12-01",
       "Position": "Production Supervisor"
     },
     {
