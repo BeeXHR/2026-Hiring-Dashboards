@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:54:08.528+08:00",
+  "updated": "2026-12-10T15:54:10.711+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -2079,6 +2079,7 @@
     },
     {
       "name": "Dec 2026 - Mechanical Intern",
+      "Employment Type": "Intern",
       "Month": "2026-12-01",
       "Position": "Mechanical Intern"
     },
