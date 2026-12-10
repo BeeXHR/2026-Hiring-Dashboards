@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:34.189+08:00",
+  "updated": "2026-12-10T15:53:30.329+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -578,7 +578,6 @@
     },
     {
       "name": "Dec 2026 - Production Planner",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Production Planner"
     },
@@ -603,7 +602,6 @@
     },
     {
       "name": "Dec 2026 - Project Engineer (Defense)",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Project Engineer (Defense)"
     },
@@ -713,7 +711,6 @@
     },
     {
       "name": "Dec 2026 - Buyer 2",
-      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Buyer 2"
     },
