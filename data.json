@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:54:16.067+08:00",
+  "updated": "2026-12-10T15:54:38.473+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -351,11 +351,6 @@
       "Resume Screened": 30,
       "Technical Assignment Sent": 4,
       "Technical Interview Scheduled": 0
-    },
-    {
-      "name": "Dec 2026 - Robotics Technical Writer",
-      "Month": "2026-12-01",
-      "Position": "Robotics Technical Writer"
     },
     {
       "name": "Nov 2026 - Robotics Technical Writer",
@@ -2869,6 +2864,9 @@
       "Resume Screened": 2,
       "Technical Assignment Sent": 0,
       "Technical Interview Scheduled": 0
+    },
+    {
+      "name": "Dec 2026 - Ops Manager"
     }
   ]
 }
