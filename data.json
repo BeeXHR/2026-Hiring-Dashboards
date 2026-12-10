@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:18.002+08:00",
+  "updated": "2026-12-10T15:53:22.242+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -187,6 +187,7 @@
     },
     {
       "name": "Dec 2026 - Manufacturing Engineer",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Manufacturing Engineer"
     },
@@ -230,6 +231,7 @@
     },
     {
       "name": "Dec 2026 - RASE",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Robotics Autonomy Software Engineer"
     },
