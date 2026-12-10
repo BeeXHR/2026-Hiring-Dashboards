@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:53:51.913+08:00",
+  "updated": "2026-12-10T15:53:54.627+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -1312,6 +1312,7 @@
     },
     {
       "name": "Dec 2026 - Ops Tech",
+      "Employment Type": "Full-time",
       "Month": "2026-12-01",
       "Position": "Operations Technician"
     },
