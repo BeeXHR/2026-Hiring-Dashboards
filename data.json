@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:00:15.204+08:00",
+  "updated": "2026-12-14T08:00:11.517+08:00",
   "priority": [
     {
       "label": "Priority roles (FTE)",
@@ -1274,11 +1274,6 @@
       "Technical Interview Scheduled": 0
     },
     {
-      "name": "Dec 2026 - Mktg Asso",
-      "Month": "2026-12-01",
-      "Position": "Marketing Associate"
-    },
-    {
       "name": "Nov 2026 - Mktg Asso",
       "Applied": 21,
       "Close Rate (%)": 0,
@@ -1435,11 +1430,6 @@
       "Resume Screened": 64,
       "Technical Assignment Sent": 2,
       "Technical Interview Scheduled": 2
-    },
-    {
-      "name": "Dec 2026 - Sr HR Manager",
-      "Month": "2026-12-01",
-      "Position": "Senior HR Manager"
     },
     {
       "name": "Nov 2026 - Sr HR Manager",
@@ -1639,6 +1629,22 @@
       "Technical Interview Scheduled": 1
     },
     {
+      "name": "April 2026 - Biz Ops Intern",
+      "Applied": 21,
+      "Close Rate (%)": 0,
+      "Culture Fit Interview": 0,
+      "HR Interview Done": 3,
+      "Interview Show Rate (%)": 150,
+      "Month": "2026-04-01",
+      "Offer Rate (%)": 0,
+      "Offered": 0,
+      "Position": "Business Operations Intern",
+      "Reached Out": 2,
+      "Resume Screened": 21,
+      "Technical Assignment Sent": 2,
+      "Technical Interview Scheduled": 1
+    },
+    {
       "name": "Dec 2026 - Robotics Software Intern",
       "Employment Type": "Intern",
       "Month": "2026-12-01",
@@ -1793,6 +1799,23 @@
       "Position": "Industrial Design Intern",
       "Reached Out": 4,
       "Resume Screened": 6
+    },
+    {
+      "name": "Sept 2026 - ID Intern",
+      "Applied": 13,
+      "Close Rate (%)": 34,
+      "HR Interview Done": 3,
+      "Interview Show Rate (%)": 60,
+      "Month": "2026-09-01",
+      "Offer Rate (%)": 8,
+      "Offered": 1,
+      "Offered Date": "2026-09-07",
+      "Onboarded": 1,
+      "Position": "Industrial Design Intern",
+      "Reached Out": 5,
+      "Resume Screened": 13,
+      "Technical Assignment Sent": 1,
+      "Time to Hire": 6
     },
     {
       "name": "Sept 2026 - ID Intern",
